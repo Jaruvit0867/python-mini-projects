@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "Akash",
+    "age": 26,
+    "birthyear": "1994",
+    "Phone-num": "088-123-444"
+  },
+  {
+    "Name": "Abhay",
+    "age": 34,
+    "birthyear": "1986"
+  },
+  {
+    "Name": "Sese",
+    "age": 21,
+    "birthyear": "2004",
+    "email": ["sese@gmail.com", "sese2@gmail.com"]
+  }
+]
